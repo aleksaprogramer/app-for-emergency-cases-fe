@@ -1,6 +1,8 @@
+import LoginForm from "../features/Authentication/LoginForm";
+
 const Login = () => {
     return (
-        <h1>Login</h1>
+        <LoginForm />
     )
 }
 
