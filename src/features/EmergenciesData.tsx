@@ -2,6 +2,7 @@ import { useQuery } from "@tanstack/react-query";
 import { pb } from "../lib/pb";
 import { type Emergency } from "../types/Emergency";
 import LoadingMessage from "../components/LoadingMessage";
+import { ErrorMessage } from "../components/ErrorMessage";
 
 const EmergenciesData = () => {
     const { data: emergencies, isLoading, isError, error } = useQuery({
@@ -13,7 +14,7 @@ const EmergenciesData = () => {
     });
 
     if (isLoading) return <LoadingMessage message="Loading emergencies..." />
-    if (isError) return <p>Error: {error.message}</p>
+    if (isError) return <ErrorMessage message={error.message} />
 
     return (
         <div>
