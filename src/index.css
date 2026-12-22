@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+/* DESIGN PATTERN */
+@theme {
+  --color-brand-orange: #BE4300;
+  --color-background: #151515;
+  --color-gray: #A1A1A1;
+  --color-white: #f9f9f9;
+  
+  --color-gray-hover: #737373;
+  --color-brand-orange-hover: #A23900;
+}
+
+@layer base {
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+
+    @apply bg-background text-gray antialiased;
+  }
+}
