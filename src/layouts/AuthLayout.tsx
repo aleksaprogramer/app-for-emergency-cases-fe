@@ -43,7 +43,7 @@ export function AuthLayout({
 
       {/* RIGHT HALF */}
       <div className="hidden lg:flex items-center justify-center bg-brand-orange p-12">
-        {/* HERE GOES THE LOGO */}
+        {/* HERE GOES THE ILLUSTRATION */}
       </div>
     </div>
   );

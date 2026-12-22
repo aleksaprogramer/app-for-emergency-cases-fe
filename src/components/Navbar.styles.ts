@@ -1,5 +1,5 @@
 export const styles = {
-    header: "w-full bg-background",
+    header: "w-full bg-background shadow-lg shadow-black/20 relative z-40",
     container: "max-w-285 my-0 mx-auto px-4 h-16 flex items-center justify-between",
     logo: "text-xl font-bold text-white tracking-tight uppercase",
     nav: "flex items-center gap-8 text-sm",
