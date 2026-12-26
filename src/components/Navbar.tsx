@@ -20,13 +20,13 @@ const Navbar = () => {
 
                 {isAuthenticated ? (
                     <div className="flex items-center gap-4">
-                        <span className="text-sm text-white">{user?.name}</span>
-                        <button onClick={logout} className={styles.registerButton}>Logout</button>
+                        <span className="text-sm text-white cursor-default">{user?.name.split(` `)[0]}</span>
+                        <button onClick={logout} className={styles.logoutBtn}>Logout</button>
                     </div>
                 ) : (
                     <div className={styles.actions}>
-                        <Link to="/login" className={styles.loginButton}>Login</Link>
-                        <Link to="/register" className={styles.registerButton}>Register</Link>
+                        <Link to="/login" className={styles.loginBtn}>Login</Link>
+                        <Link to="/register" className={styles.registerBtn}>Register</Link>
                     </div>
                 )}
             </div>

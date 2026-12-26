@@ -85,7 +85,7 @@ const RegisterForm = () => {
         <FormInput
           label="Confirm Password"
           type="password"
-          placeholder="Reapeat the password"
+          placeholder="Repeat the password"
           registration={register("passwordConfirm", {
             required: "Password confim is required",
             validate: (value) => value === password || "Passwords don't match.",
